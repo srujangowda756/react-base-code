@@ -1,17 +1,16 @@
-# React + Vite
+# 1. Frontend Design
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+npx skills add anthropics/skills --skill frontend-design
 
-Currently, two official plugins are available:
+# 2. Taste
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+npx skills add Leonxlnx/taste-skill --skill design-taste-frontend
 
-## React Compiler
+# 3. Impeccable
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+npx impeccable install
 
-## Expanding the ESLint configuration
+# 4. UI UX Pro Max
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 
@@ -26,3 +25,24 @@ npm run build
 To check the code for errors, formatting issues, and style problems, run:
 
 npm run lint
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill
+
+# 5. GSAP Skills
+
+npx skills add greensock/gsap-skills
+
+# 6. Emil Kowalski's Skills
+
+npx skills@latest add emilkowalski/skills
+
+# 7. Three.js Skills
+
+npx skills add cloudai-x/threejs-skills
+
+# 8. ThreeUI
+
+npm install @designcodeio/threeui
+
+# 9. Meng To's Skills
+
+npx skills add MengTo/Skills
